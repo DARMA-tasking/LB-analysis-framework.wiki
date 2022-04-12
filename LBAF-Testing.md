@@ -19,7 +19,7 @@ A file which contains all required packages for testing purposes can be found un
   - in `<project-path>/artifacts` following reports can be found:
     - coverage report (html and text)
     - pylint report (text)
-  - all tests as well as coverage and pylint output are printed to sdtout as well
+  - all tests as well as coverage and pylint output are printed to stdout as well
 
 ## Badges creation
 - In order to create a badges for further use in repository:
