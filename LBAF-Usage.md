@@ -1,5 +1,5 @@
 ## Preparing config file:
-- a `sample config file` could be found under `LB-analysis-framework/src/lbaf/Applications/conf.yaml`
+- a `sample config file` could be found under `LB-analysis-framework/config/conf.yaml`
 - description of the parameters which could be passed into config file is in the `sample config file`
 
 ## LBAF from source
@@ -12,7 +12,7 @@ cd LB-analysis-framework
 
 Config file could be passed as a command line argument to lbaf e.g.(assuming one is in `LB-analysis-framework` dir):
   - ```
-    python src/lbaf/Applications/LBAF_app.py -c=<path-to-config-file>
+    python src/lbaf/Applications/LBAF_app.py -c=config/conf.yaml
     ```
 
 ## LBAF as a PyPi package
