@@ -12,46 +12,48 @@ cd LB-analysis-framework
 
 Config file could be passed as a command line argument to lbaf e.g.(assuming one is in `LB-analysis-framework` dir):
   - ```
-    python src/lbaf/Applications/LBAF_app.py -c=config/conf.yaml
+    python src/lbaf/Applications/LBAF_app.py -c config/conf.yaml
     ```
 
 ## LBAF as a PyPi package
 
 ```shell
 pip install lbaf
-python -m lbaf -c=<path-to-config-file>
+python -m lbaf -c <path-to-config-file>
 ```
 
 ## JSON data files Validator
 
 JSON data files Validator validates VT data files against defined schema.
 
-Schema is defined in `<project-path>/src/lbaf/IO/schemaValidator.py`.
+Schema is defined in VT's `JSON_data_files_validator.py`, found [here](https://raw.githubusercontent.com/DARMA-tasking/vt/develop/scripts/JSON_data_files_validator.py), which can be loaded using `JSON_data_files_validator_loader.py`.
 
-JSON data files Validator is located in `<project-path>/src/lbaf/Utils/JSON_data_files_validator.py`.
+```shell
+python <project-path>/src/lbaf/Applications/JSON_data_files_validator_loader.py`
+```
 
 Usage for single file:
 ```shell
 # With relative path
-python JSON_data_files_validator.py --file_path=../../../data/8color-4node-data/data.0.json
+python JSON_data_files_validator.py --file_path=../../../data/nolb-8color-16nodes-data/data.0.json
 
 # With absolute path
-python JSON_data_files_validator.py --file_path=<project-path>/data/8color-4node-data/data.0.json
+python JSON_data_files_validator.py --file_path=<project-path>/data/nolb-8color-16nodes-data/data.0.json
 ```
 
 Usage for many files in the same directory:
 ```shell
 # With relative path
-python JSON_data_files_validator.py --dir_path=../../../data/8color-4node-data
+python JSON_data_files_validator.py --dir_path=../../../data/nolb-8color-16nodes-data
 
 # With absolute path
-python JSON_data_files_validator.py --dir_path=<project-path>/data/8color-4node-data
+python JSON_data_files_validator.py --dir_path=<project-path>/data/nolb-8color-16nodes-data
 
 # Optionally one could pass --file_prefix and/or --file_suffix
 # When one passes files with given prefix/suffix or both will be validated
 # When no prefix and suffix will be given validator will find most common prefix and suffix in the directory 
 # and will use them for validation process
-python JSON_data_files_validator.py --dir_path=../../../data/8color-4node-data --file_prefix=data --file_suffix=json
+python JSON_data_files_validator.py --dir_path=../../../data/nolb-8color-16nodes-data --file_prefix=data --file_suffix=json
 ```
 
 ## Rank Object Enumerator
