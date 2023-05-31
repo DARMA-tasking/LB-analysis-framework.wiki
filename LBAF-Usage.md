@@ -12,7 +12,7 @@ cd LB-analysis-framework
 
 Config file could be passed as a command line argument to lbaf e.g.(assuming one is in `LB-analysis-framework` dir):
   - ```
-    python src/lbaf/Applications/LBAF_app.py -c=<config-file-name>
+    python src/lbaf/Applications/LBAF_app.py -c=<path-to-config-file>
     ```
 
 ## LBAF as a PyPi package
