@@ -12,7 +12,7 @@ git clone https://github.com/DARMA-tasking/LB-analysis-framework.git
 cd LB-analysis-framework
 ```
 
-Config file could be passed as a command line argument to lbaf e.g.(assuming one is in `LB-analysis-framework` dir):
+Config file could be passed as a command line argument to lbaf e.g. (assuming one is in `LB-analysis-framework` dir):
   - ```
     python src/lbaf/Applications/LBAF_app.py -c config/conf.yaml
     ```
@@ -33,6 +33,8 @@ Schema is defined in VT's `JSON_data_files_validator.py`, found [here](https://r
 ```shell
 python <project-path>/src/lbaf/Applications/JSON_data_files_validator_loader.py`
 ```
+
+This will load `JSON_data_files_validator.py` into `<project-path>/src/lbaf/imported`.
 
 Usage for single file:
 ```shell
