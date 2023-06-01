@@ -1,8 +1,10 @@
 ## Preparing config file:
-- a `sample config file` could be found under `LB-analysis-framework/config/conf.yaml`
-- description of the parameters which could be passed into config file is in the `sample config file`
+- a `sample config file` can be found under `LB-analysis-framework/config/conf.yaml`
+- a description of the parameters which could be passed into config file is in the `sample config file`
 
 ## LBAF from source
+
+The LBAF is available from source only now. It requires [Python 3.8](https://www.python.org/downloads/) to run.
 
 Cloning repository:
 ```shell
