@@ -28,7 +28,7 @@ python -m lbaf -c <path-to-config-file>
 
 JSON data files Validator validates VT data files against defined schema.
 
-Schema is defined in VT's `JSON_data_files_validator.py`, found [here](https://raw.githubusercontent.com/DARMA-tasking/vt/develop/scripts/JSON_data_files_validator.py), which can be loaded using `JSON_data_files_validator_loader.py`.
+Schema is defined in VT's [`JSON_data_files_validator.py`](https://raw.githubusercontent.com/DARMA-tasking/vt/develop/scripts/JSON_data_files_validator.py), which can be loaded using `JSON_data_files_validator_loader.py`.
 
 ```shell
 python <project-path>/src/lbaf/Applications/JSON_data_files_validator_loader.py`
