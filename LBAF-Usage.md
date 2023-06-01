@@ -11,6 +11,18 @@ Cloning repository:
 git clone https://github.com/DARMA-tasking/LB-analysis-framework.git
 cd LB-analysis-framework
 ```
+Currently, the only working version of Python is 3.8. This is due to the compatibility of used packages.
+
+Make sure you have all required Python packages installed with:
+```shell
+pip install -r requirements-3.8.txt
+```
+
+Requirements are divided into `LBAF dependencies` and `LBAF testing`.
+
+`LBAF dependencies` are needed in order to LBAF to work.
+
+`LBAF testing` are needed for testing purposes.
 
 Config file could be passed as a command line argument to lbaf e.g. (assuming one is in `LB-analysis-framework` dir):
   - ```
