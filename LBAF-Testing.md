@@ -1,5 +1,5 @@
 Testing in LBAF are divided into two types of tests: *Unit Tests* and *Acceptance Tests*
- test is checking for expected output
+Each test is checking for expected output.
 
 ## Requirements for testing
 
