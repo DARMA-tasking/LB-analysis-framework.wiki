@@ -20,33 +20,18 @@ pip install -r requirements-3.8.txt
 
 Requirements are divided into `LBAF dependencies` and `LBAF testing`.
 
-`LBAF dependencies` are needed in order to LBAF to work.
+* `LBAF dependencies` are needed in order to LBAF to work.
 
-`LBAF testing` are needed for testing purposes.
+* `LBAF testing` are needed for testing purposes.
 
 Config file could be passed as a command line argument to lbaf e.g. (assuming one is in `LB-analysis-framework` dir):
   - ```
     python src/lbaf/Applications/LBAF_app.py -c config/conf.yaml
     ```
 
-## LBAF as a PyPi package
+## JSON Data Files Validator
 
-```shell
-pip install lbaf
-python -m lbaf -c <path-to-config-file>
-```
-
-## JSON data files Validator
-
-JSON data files Validator validates VT data files against defined schema.
-
-Schema is defined in VT's [`JSON_data_files_validator.py`](https://raw.githubusercontent.com/DARMA-tasking/vt/develop/scripts/JSON_data_files_validator.py), which can be loaded using `JSON_data_files_validator_loader.py`.
-
-```shell
-python <project-path>/src/lbaf/Applications/JSON_data_files_validator_loader.py`
-```
-
-This will load `JSON_data_files_validator.py` into `<project-path>/src/lbaf/imported`.
+The JSON Data Files Validator (`JSON_data_files_validator.py`) validates VT data files against defined schema. It is located in the VT repository and can be found [here](https://raw.githubusercontent.com/DARMA-tasking/vt/develop/scripts/JSON_data_files_validator.py).
 
 Usage for single file:
 ```shell
