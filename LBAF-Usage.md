@@ -20,7 +20,7 @@ Requirements are divided into `LBAF dependencies` and `LBAF testing`.
 
 * `LBAF testing` are needed for testing purposes.
 
-## Preparing config file:
+## Preparing config file
 A `sample config file` can be found under `LB-analysis-framework/config/conf.yaml`
 - a description of the parameters which could be passed into config file is in the `sample config file`
 
