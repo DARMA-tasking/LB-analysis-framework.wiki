@@ -4,14 +4,14 @@
 
 ## LBAF from source
 
-The LBAF is available from source only now. It requires [Python 3.8](https://www.python.org/downloads/) to run.
+The LBAF is available from source only now.
 
 Cloning repository:
 ```shell
 git clone https://github.com/DARMA-tasking/LB-analysis-framework.git
 cd LB-analysis-framework
 ```
-Currently, the only working version of Python is 3.8. This is due to the compatibility of used packages.
+Currently, the only working version of Python is [Python 3.8](https://www.python.org/downloads/). This is due to the compatibility of used packages.
 
 Make sure you have all required Python packages installed with:
 ```shell
