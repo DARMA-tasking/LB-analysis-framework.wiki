@@ -1,7 +1,3 @@
-## Preparing config file:
-- a `sample config file` can be found under `LB-analysis-framework/config/conf.yaml`
-- a description of the parameters which could be passed into config file is in the `sample config file`
-
 ## LBAF from source
 
 The LBAF is available from source only now.
@@ -23,6 +19,10 @@ Requirements are divided into `LBAF dependencies` and `LBAF testing`.
 * `LBAF dependencies` are needed in order to LBAF to work.
 
 * `LBAF testing` are needed for testing purposes.
+
+## Preparing config file:
+A `sample config file` can be found under `LB-analysis-framework/config/conf.yaml`
+- a description of the parameters which could be passed into config file is in the `sample config file`
 
 Config file could be passed as a command line argument to lbaf e.g. (assuming one is in `LB-analysis-framework` dir):
   - ```
@@ -56,5 +56,3 @@ python JSON_data_files_validator.py --dir_path=<project-path>/data/nolb-8color-1
 # and will use them for validation process
 python JSON_data_files_validator.py --dir_path=../../../data/nolb-8color-16nodes-data --file_prefix=data --file_suffix=json
 ```
-
-## Rank Object Enumerator
